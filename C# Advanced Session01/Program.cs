@@ -88,16 +88,27 @@ namespace C__Advanced_Session01
             //The struct constraint specifies that the generic type parameter must be a value type, such as int
 
 
-            Container container = new Container
-            {
-                Id = 1,
-                Name = "Iphone"
-            };
+            //Container container = new Container
+            //{
+            //    Id = 1,
+            //    Name = "Iphone"
+            //};
 
-            Pair<Container> obj = new Pair<Container>(container);
+            //Pair<Container> obj = new Pair<Container>(container);
 
-            Console.WriteLine(obj.Value.Id);
-            Console.WriteLine(obj.Value.Name);
+            //Console.WriteLine(obj.Value.Id);
+            //Console.WriteLine(obj.Value.Name);
+            #endregion
+
+
+            #region Question8
+
+            //Q8: What is the class constraint? Write an example.
+            //The class constraint specifies that the generic type T must be a reference type, such as a class or string.
+
+            Pair<string> obj = new Pair<string>("Mostafa");
+
+            Console.WriteLine(obj.Value);
             #endregion
         }
     }

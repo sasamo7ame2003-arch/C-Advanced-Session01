@@ -5,7 +5,7 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    public class Pair<T> where T : struct
+    public class Pair<T> where T : class
     {
         public T Value { get; set; }
 

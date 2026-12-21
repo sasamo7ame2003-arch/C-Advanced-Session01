@@ -4,9 +4,15 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-     public interface IRepository
+    public interface IRepository <out T>
     {
-        void Add();
+
+       
+        
+            T GetItem();
+        
+
+        //void Add();
 
         //void Add(T item);
         //IEnumerable<T> GetAll();

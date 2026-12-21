@@ -184,16 +184,26 @@ namespace C__Advanced_Session01
             //Console.WriteLine(obj1.Value);
             //Console.WriteLine(obj2.Value == null);
             #endregion
-            #region Question13
-            SafeList<int> numbers = new SafeList<int>();
+            #region Question14
+            //SafeList<int> numbers = new SafeList<int>();
 
-            numbers.Add(10);
-            numbers.Add(20);
-            numbers.Add(30);
+            //numbers.Add(10);
+            //numbers.Add(20);
+            //numbers.Add(30);
 
-            Console.WriteLine(numbers.GetItem(1)); 
-            Console.WriteLine(numbers.GetItem(5)); 
-            Console.WriteLine(numbers.GetItem(-1)); 
+            //Console.WriteLine(numbers.GetItem(1)); 
+            //Console.WriteLine(numbers.GetItem(5)); 
+            //Console.WriteLine(numbers.GetItem(-1)); 
+            #endregion
+            #region Question15
+            //Q15: What is covariance? Explain the 'out' keyword.
+            //Covariance allows you to use a more derived type (child class) instead of a less derived type (parent class) when working with generic interfaces or delegate
+            IRepository<Dog> dogRepo = new DogRepository();
+
+            IRepository<Animal> animalRepo = dogRepo;
+
+            Console.WriteLine(animalRepo.GetItem().GetType().Name);
+
             #endregion
         }
     }

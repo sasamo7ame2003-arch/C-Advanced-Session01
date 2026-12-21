@@ -4,13 +4,14 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    internal interface IRepository<T>
+     public interface IRepository
     {
-        
-        void Add(T item);
-        IEnumerable<T> GetAll();
-    
-        void Update(T item);
-        void Delete(T item);
+        void Add();
+
+        //void Add(T item);
+        //IEnumerable<T> GetAll();
+
+        //void Update(T item);
+        //void Delete(T item);
     }
 }

@@ -5,22 +5,27 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    public class Pair<T> where T : new()
+    public class Pair<T> where T : IRepository
     {
-        public T Create()
+
+        public void Display(T item)
         {
-            return new T();
+            item.Add();
         }
-    
-    
+        //public T Create()
+        //{
+        //    return new T();
+        //}
+
+
         //public T Value { get; set; }
 
         //public Pair(T value)
         //{
         //    Value = value;
         //}
-    
-    
+
+
 
 
         //public TKey Key { get; set; }
@@ -75,13 +80,13 @@ namespace C__Advanced_Session01
         //    this.name = name;
         //    this.price = price;
         //}
-     
+
 
         //public override string ToString()
         //{
         //    return $" {id}  {name}  {price}";
         //}
-         
-        
+
+
     }
 }

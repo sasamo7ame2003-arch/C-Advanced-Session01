@@ -116,18 +116,35 @@ namespace C__Advanced_Session01
             //Q9: What is the new() constraint? Write an example.
             //The new() constraint specifies that the generic type T must have a public parameterless constructor (constructor without parameters
 
-            Pair<Container> obj = new Pair<Container>();
+            //Pair<Container> obj = new Pair<Container>();
 
-            Container container = obj.Create();
+            //Container container = obj.Create();
 
-        
-            container.Name = "Iphone";
 
-          
-            Console.WriteLine(container.Name);
+            //container.Name = "Iphone";
+
+
+            //Console.WriteLine(container.Name);
 
             #endregion
 
+            #region Question10
+            //Q10: What is the interface constraint? Write an example.
+
+            Container container = new Container
+            {
+                Id = 1,
+                Name = "Iphone"
+            };
+
+            Pair<Container> obj = new Pair<Container>();
+
+            obj.Display(container);
+
+            #endregion
         }
     }
+
 }
+      
+  

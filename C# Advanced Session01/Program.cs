@@ -13,14 +13,24 @@ namespace C__Advanced_Session01
             #endregion
 
             #region Question2
-            //Q2: Write a generic class Container<T> with Add and Get  methods
-            Container<int> obj = new Container<int>();
+            ////Q2: Write a generic class Container<T> with Add and Get  methods
+            //Container<int> obj = new Container<int>();
 
-            obj.Add(100);
-     
-            Console.WriteLine(obj.Get());
+            //obj.Add(100);
+
+            //Console.WriteLine(obj.Get());
 
 
+            #endregion
+            #region Question3
+            //Q3:What are multiple type parameters? Write Pair<TKey,TValue >.
+
+
+            //A generic class can have more than one type parameter
+            Pair<int, string> obj = new Pair<int, string>(23,"mostafa");
+      
+           Console.WriteLine(obj.Key);
+            Console.WriteLine(obj.Value);
             #endregion
         }
     }

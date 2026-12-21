@@ -5,14 +5,20 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    public class Pair<T> where T : class
+    public class Pair<T> where T : new()
     {
-        public T Value { get; set; }
-
-        public Pair(T value)
+        public T Create()
         {
-            Value = value;
+            return new T();
         }
+    
+    
+        //public T Value { get; set; }
+
+        //public Pair(T value)
+        //{
+        //    Value = value;
+        //}
     
     
 

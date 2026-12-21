@@ -4,10 +4,12 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    public struct Container
+    public class Container
     {
-        public int Id;
-        public string Name;
+     
+        
+            public string Name { get; set; }
+        
     }
 }  
  

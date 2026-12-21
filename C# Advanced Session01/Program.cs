@@ -106,10 +106,28 @@ namespace C__Advanced_Session01
             //Q8: What is the class constraint? Write an example.
             //The class constraint specifies that the generic type T must be a reference type, such as a class or string.
 
-            Pair<string> obj = new Pair<string>("Mostafa");
+            //Pair<string> obj = new Pair<string>("Mostafa");
 
-            Console.WriteLine(obj.Value);
+            //Console.WriteLine(obj.Value);
             #endregion
+
+
+            #region Question9
+            //Q9: What is the new() constraint? Write an example.
+            //The new() constraint specifies that the generic type T must have a public parameterless constructor (constructor without parameters
+
+            Pair<Container> obj = new Pair<Container>();
+
+            Container container = obj.Create();
+
+        
+            container.Name = "Iphone";
+
+          
+            Console.WriteLine(container.Name);
+
+            #endregion
+
         }
     }
 }

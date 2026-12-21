@@ -149,9 +149,24 @@ namespace C__Advanced_Session01
             //Q11: What is the base class constraint? Write an example.
             // The base class constraint specifies that the generic type T must inherit from a specific base class
 
+            //Container container = new Container
+            //{
+            //    Id = 2,
+            //    Name = "Iphone 18 pro max"
+            //};
+
+            //Pair<Container> obj = new Pair<Container>(container);
+
+            //Console.WriteLine(obj.Value.Id);
+            //Console.WriteLine(obj.Value.Name);
+            #endregion
+            #region Question12 
+
+            //Q12: How do you apply multiple constraints? Write an example.
+            //You can apply multiple constraints to a generic type using where followed by the constraints separated by commas
             Container container = new Container
             {
-                Id = 2,
+                Id =3,
                 Name = "Iphone 18 pro max"
             };
 
@@ -160,6 +175,7 @@ namespace C__Advanced_Session01
             Console.WriteLine(obj.Value.Id);
             Console.WriteLine(obj.Value.Name);
             #endregion
+
         }
     }
 

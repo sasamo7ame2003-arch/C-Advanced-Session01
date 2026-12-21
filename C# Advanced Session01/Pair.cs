@@ -5,7 +5,7 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    public class Pair<T> where T : Container
+    public class Pair<T> where T : Container, new()
     {
         public T Value { get; set; }
 

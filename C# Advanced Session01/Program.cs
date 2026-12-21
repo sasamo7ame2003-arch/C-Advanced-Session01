@@ -224,14 +224,20 @@ namespace C__Advanced_Session01
             #endregion
             #region Question18
             //Static members in generic types have a separate copy for each closed generic type.
-            Container<int>.Count = 5;
-            Container<string>.Count = 10;
+            //Container<int>.Count = 5;
+            //Container<string>.Count = 10;
 
-            Console.WriteLine(Container<int>.Count);
-            Console.WriteLine(Container<string>.Count);
+            //Console.WriteLine(Container<int>.Count);
+            //Console.WriteLine(Container<string>.Count);
             #endregion
+            #region Question19
+            //Q19: How can you inherit from a generic class?
 
+            //You can inherit from a generic class by specifying the data type in the derived class declaration.
+            #endregion
+            
 
+          
         }
     }
 

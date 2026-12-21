@@ -8,8 +8,19 @@ namespace C__Advanced_Session01
         {
             #region Question1
             //Q1: What is a generic class? Why use generics?
-            Generic Class is a class that can work with different data types using a type parameter
-            We use Generics to achieve code reusability and type safety.
+            //Generic Class is a class that can work with different data types using a type parameter
+            //We use Generics to achieve code reusability and type safety.
+            #endregion
+
+            #region Question2
+            //Q2: Write a generic class Container<T> with Add and Get  methods
+            Container<int> obj = new Container<int>();
+
+            obj.Add(100);
+     
+            Console.WriteLine(obj.Get());
+
+
             #endregion
         }
     }

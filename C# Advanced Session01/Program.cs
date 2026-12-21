@@ -178,11 +178,22 @@ namespace C__Advanced_Session01
             #region Question13
             //Q13: What does the default keyword do in generics?
             //The default keyword returns the default value of a generic type t
-            Pair<int> obj1 = new Pair<int>();
-            Pair<string> obj2 = new Pair<string>();
+            //Pair<int> obj1 = new Pair<int>();
+            //Pair<string> obj2 = new Pair<string>();
 
-            Console.WriteLine(obj1.Value);
-            Console.WriteLine(obj2.Value == null);
+            //Console.WriteLine(obj1.Value);
+            //Console.WriteLine(obj2.Value == null);
+            #endregion
+            #region Question13
+            SafeList<int> numbers = new SafeList<int>();
+
+            numbers.Add(10);
+            numbers.Add(20);
+            numbers.Add(30);
+
+            Console.WriteLine(numbers.GetItem(1)); 
+            Console.WriteLine(numbers.GetItem(5)); 
+            Console.WriteLine(numbers.GetItem(-1)); 
             #endregion
         }
     }

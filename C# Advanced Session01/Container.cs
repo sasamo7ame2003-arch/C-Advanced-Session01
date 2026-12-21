@@ -4,14 +4,14 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    public struct Container : IRepository
+    public class Container 
     {
         public int Id;
         public string Name;
 
-        public void Add()
-        {
-            Console.WriteLine($"{Id} - {Name}");
-        }
+        //public void Add()
+        //{
+        //    Console.WriteLine($"{Id} - {Name}");
+        //}
     }
 }   

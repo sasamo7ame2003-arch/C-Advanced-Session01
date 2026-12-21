@@ -131,16 +131,34 @@ namespace C__Advanced_Session01
             #region Question10
             //Q10: What is the interface constraint? Write an example.
 
+            //Container container = new Container
+            //{
+            //    Id = 1,
+            //    Name = "Iphone"
+            //};
+
+            //Pair<Container> obj = new Pair<Container>();
+
+            //obj.Display(container);
+
+            #endregion
+
+
+            #region Question11
+
+            //Q11: What is the base class constraint? Write an example.
+            // The base class constraint specifies that the generic type T must inherit from a specific base class
+
             Container container = new Container
             {
-                Id = 1,
-                Name = "Iphone"
+                Id = 2,
+                Name = "Iphone 18 pro max"
             };
 
-            Pair<Container> obj = new Pair<Container>();
+            Pair<Container> obj = new Pair<Container>(container);
 
-            obj.Display(container);
-
+            Console.WriteLine(obj.Value.Id);
+            Console.WriteLine(obj.Value.Name);
             #endregion
         }
     }

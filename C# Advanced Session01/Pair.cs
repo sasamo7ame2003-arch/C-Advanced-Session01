@@ -5,13 +5,18 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    public class Pair<T> where T : IRepository
+    public class Pair<T> where T : Container
     {
+        public T Value { get; set; }
 
-        public void Display(T item)
+        public Pair(T value)
         {
-            item.Add();
+            Value = value;
         }
+        //public void Display(T item)
+        //{
+        //    item.Add();
+        //}
         //public T Create()
         //{
         //    return new T();

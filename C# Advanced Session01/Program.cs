@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel;
+using System.Diagnostics.Metrics;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C__Advanced_Session01
@@ -221,6 +222,15 @@ namespace C__Advanced_Session01
             //Covariance(out): Allows using a Child type instead of a Parent type. Used for output(return types).
             //Contravariance(in): Allows using a Parent type instead of a Child type. Used for input(parameters).
             #endregion
+            #region Question18
+            //Static members in generic types have a separate copy for each closed generic type.
+            Container<int>.Count = 5;
+            Container<string>.Count = 10;
+
+            Console.WriteLine(Container<int>.Count);
+            Console.WriteLine(Container<string>.Count);
+            #endregion
+
 
         }
     }

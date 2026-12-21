@@ -4,10 +4,12 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    public class Container 
+    public class Container <T>
+
     {
-        public int Id;
-        public string Name;
+        public static int Count = 0;
+        //public int Id;
+        //public string Name;
 
         //public void Add()
         //{

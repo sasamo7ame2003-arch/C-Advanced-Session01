@@ -1,10 +1,16 @@
-﻿namespace C__Advanced_Session01
+﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace C__Advanced_Session01
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region Question1
+            //Q1: What is a generic class? Why use generics?
+            Generic Class is a class that can work with different data types using a type parameter
+            We use Generics to achieve code reusability and type safety.
+            #endregion
         }
     }
 }

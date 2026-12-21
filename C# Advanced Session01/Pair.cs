@@ -5,8 +5,16 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    internal class Pair
+    public class Pair<T> where T : struct
     {
+        public T Value { get; set; }
+
+        public Pair(T value)
+        {
+            Value = value;
+        }
+    
+    
 
 
         //public TKey Key { get; set; }
@@ -51,22 +59,22 @@ namespace C__Advanced_Session01
 
         //}
 
-        public int id { get; set; }
-        public string name { get; set; }
-        public decimal price { get; set; }
+        //public int id { get; set; }
+        //public string name { get; set; }
+        //public decimal price { get; set; }
 
-        public Pair(int id, string name, decimal price)
-        {
-            this.id = id;
-            this.name = name;
-            this.price = price;
-        }
+        //public Pair(int id, string name, decimal price)
+        //{
+        //    this.id = id;
+        //    this.name = name;
+        //    this.price = price;
+        //}
      
 
-        public override string ToString()
-        {
-            return $" {id}  {name}  {price}";
-        }
+        //public override string ToString()
+        //{
+        //    return $" {id}  {name}  {price}";
+        //}
          
         
     }

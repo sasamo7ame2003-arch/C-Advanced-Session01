@@ -1,4 +1,5 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+﻿using System.ComponentModel;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C__Advanced_Session01
 {
@@ -39,9 +40,9 @@ namespace C__Advanced_Session01
             //Q4: What is a generic method? Write Swap<T> method.
 
 
-            //A Method can be generic even if the class is not generic
-            int x = 10;
-            int y = 20;
+            ////A Method can be generic even if the class is not generic
+            //int x = 10;
+            //int y = 20;
             //Console.WriteLine(x);
             //Console.WriteLine(y);
 
@@ -70,13 +71,33 @@ namespace C__Advanced_Session01
             #region Question6
 
             //A generic interface is an interface that uses a type parameter (T), allowing it to work with different data types.
-            IRepository<Pair> repository1= new Container();
+            //IRepository<Pair> repository1= new Container();
 
 
-            repository1.Add(new Pair(1, "Iphone", 80000m);
+            //repository1.Add(new Pair(1, "Iphone", 80000m);
 
-            repository1.Add(new Pair(2, "Iphone", 50000m);
-            Console.WriteLine(repository1.GetAll().Count());
+            //repository1.Add(new Pair(2, "Iphone", 50000m);
+            //Console.WriteLine(repository1.GetAll().Count());
+            #endregion
+
+
+            #region Question7
+
+            //Q7: What is the 'struct' constraint? Write an example.
+
+            //The struct constraint specifies that the generic type parameter must be a value type, such as int
+
+
+            Container container = new Container
+            {
+                Id = 1,
+                Name = "Iphone"
+            };
+
+            Pair<Container> obj = new Pair<Container>(container);
+
+            Console.WriteLine(obj.Value.Id);
+            Console.WriteLine(obj.Value.Name);
             #endregion
         }
     }

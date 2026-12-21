@@ -164,18 +164,26 @@ namespace C__Advanced_Session01
 
             //Q12: How do you apply multiple constraints? Write an example.
             //You can apply multiple constraints to a generic type using where followed by the constraints separated by commas
-            Container container = new Container
-            {
-                Id =3,
-                Name = "Iphone 18 pro max"
-            };
+            //Container container = new Container
+            //{
+            //    Id =3,
+            //    Name = "Iphone 18 pro max"
+            //};
 
-            Pair<Container> obj = new Pair<Container>(container);
+            //Pair<Container> obj = new Pair<Container>(container);
 
-            Console.WriteLine(obj.Value.Id);
-            Console.WriteLine(obj.Value.Name);
+            //Console.WriteLine(obj.Value.Id);
+            //Console.WriteLine(obj.Value.Name);
             #endregion
+            #region Question13
+            //Q13: What does the default keyword do in generics?
+            //The default keyword returns the default value of a generic type t
+            Pair<int> obj1 = new Pair<int>();
+            Pair<string> obj2 = new Pair<string>();
 
+            Console.WriteLine(obj1.Value);
+            Console.WriteLine(obj2.Value == null);
+            #endregion
         }
     }
 

@@ -57,17 +57,27 @@ namespace C__Advanced_Session01
             #region Question5
 
             //Q5: Write a generic method FindMax<T> that finds maximum value
-            
 
-            int[] numbers = { 10, 30, 50, 70, 100 };
 
-          
+            //int[] numbers = { 10, 30, 50, 70, 100 };
 
-            Console.WriteLine(Pair.FindMax(numbers));
+
+
+            //Console.WriteLine(Pair.FindMax(numbers));
 
             #endregion
 
+            #region Question6
 
+            //A generic interface is an interface that uses a type parameter (T), allowing it to work with different data types.
+            IRepository<Pair> repository1= new Container();
+
+
+            repository1.Add(new Pair(1, "Iphone", 80000m);
+
+            repository1.Add(new Pair(2, "Iphone", 50000m);
+            Console.WriteLine(repository1.GetAll().Count());
+            #endregion
         }
     }
 }

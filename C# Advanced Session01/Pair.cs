@@ -5,16 +5,16 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    internal  class Pair 
+    internal class Pair
     {
-    
+
 
         //public TKey Key { get; set; }
-      
 
-   
+
+
         //public TValue Value { get; set; }
-        
+
 
         //public Pair (TKey key, TValue value)
         //{
@@ -32,26 +32,42 @@ namespace C__Advanced_Session01
 
         //}
 
-        public static void printArray<T> (T[] array)
+        //public static void printArray<T> (T[] array)
+        //{
+        //   foreach (T item in array) 
+        //        Console.WriteLine (item);
+        //}
+
+
+        //public static T FindMax <T>  (T[] items) where T : IComparable<T>
+        //{
+        //    T max = items[0];
+        //    foreach (T item in items)
+        //    {
+        //        if(item.CompareTo(max)>0)
+        //            max= item;
+        //    }
+        //    return max;
+
+        //}
+
+        public int id { get; set; }
+        public string name { get; set; }
+        public decimal price { get; set; }
+
+        public Pair(int id, string name, decimal price)
         {
-           foreach (T item in array) 
-                Console.WriteLine (item);
+            this.id = id;
+            this.name = name;
+            this.price = price;
         }
+     
 
-
-        public static T FindMax <T>  (T[] items) where T : IComparable<T>
+        public override string ToString()
         {
-            T max = items[0];
-            foreach (T item in items)
-            {
-                if(item.CompareTo(max)>0)
-                    max= item;
-            }
-            return max;
-
+            return $" {id}  {name}  {price}";
         }
-
-
-
+         
+        
     }
 }

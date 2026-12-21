@@ -22,15 +22,36 @@ namespace C__Advanced_Session01
 
 
             #endregion
+
             #region Question3
+
             //Q3:What are multiple type parameters? Write Pair<TKey,TValue >.
 
 
             //A generic class can have more than one type parameter
-            Pair<int, string> obj = new Pair<int, string>(23,"mostafa");
-      
-           Console.WriteLine(obj.Key);
-            Console.WriteLine(obj.Value);
+            // Pair<int, string> obj = new Pair<int, string>(23,"mostafa");
+
+            //Console.WriteLine(obj.Key);
+            // Console.WriteLine(obj.Value);
+            #endregion
+
+            #region Question4
+            //Q4: What is a generic method? Write Swap<T> method.
+
+
+            //A Method can be generic even if the class is not generic
+            int x = 10;
+            int y = 20;
+            Console.WriteLine(x);
+            Console.WriteLine(y);
+
+            Console.WriteLine();
+
+            Pair.Swap(ref  x, ref y);
+
+            Console.WriteLine($"After  =>  {x}");
+
+            Console.WriteLine($"After  =>  {y}");
             #endregion
         }
     }

@@ -4,19 +4,19 @@ using System.Text;
 
 namespace C__Advanced_Session01
 {
-    internal class Container <T>
+    internal class Container 
     {
-        public T Value { get; set; }
+        //public T Value { get; set; }
 
-        public void Add(T value)
-        {
-            Value = value;
-        }
+        //public void Add(T value)
+        //{
+        //    Value = value;
+        //}
 
-        public T Get()
-        {
-            return Value;
-        }
+        //public T Get()
+        //{
+        //    return Value;
+        //}
 
 
 

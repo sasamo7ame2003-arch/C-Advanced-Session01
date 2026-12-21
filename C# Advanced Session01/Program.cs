@@ -198,15 +198,24 @@ namespace C__Advanced_Session01
             #region Question15
             //Q15: What is covariance? Explain the 'out' keyword.
             //Covariance allows you to use a more derived type (child class) instead of a less derived type (parent class) when working with generic interfaces or delegate
-            IRepository<Dog> dogRepo = new DogRepository();
+            //IRepository<Dog> dogRepo = new DogRepository();
 
-            IRepository<Animal> animalRepo = dogRepo;
+            //IRepository<Animal> animalRepo = dogRepo;
 
-            Console.WriteLine(animalRepo.GetItem().GetType().Name);
+            //Console.WriteLine(animalRepo.GetItem().GetType().Name);
 
             #endregion
-        }
+            #region Question16
+            //Q16: What is contravariance? Explain the 'in' keyword
+            //Contravariance allows using a less derived type (Parent) instead of a more derived type (Child).
+            //The in keyword allows a generic type parameter to be used only as an input parameter, not as a return type.
+        //    public interface IRepository<in T>
+        //{
+        //    void Add(T item);
+        //}
+            #endregion
     }
+        }
 
 }
       

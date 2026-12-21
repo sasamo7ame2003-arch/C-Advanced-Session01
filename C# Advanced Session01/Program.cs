@@ -209,13 +209,21 @@ namespace C__Advanced_Session01
             //Q16: What is contravariance? Explain the 'in' keyword
             //Contravariance allows using a less derived type (Parent) instead of a more derived type (Child).
             //The in keyword allows a generic type parameter to be used only as an input parameter, not as a return type.
-        //    public interface IRepository<in T>
-        //{
-        //    void Add(T item);
-        //}
+            //    public interface IRepository<in T>
+            //{
+            //    void Add(T item);
+            //}
             #endregion
-    }
+            #region Question17
+            //Q17: What is the difference between covariance and
+            //contravariance ?
+
+            //Covariance(out): Allows using a Child type instead of a Parent type. Used for output(return types).
+            //Contravariance(in): Allows using a Parent type instead of a Child type. Used for input(parameters).
+            #endregion
+
         }
+    }
 
 }
       

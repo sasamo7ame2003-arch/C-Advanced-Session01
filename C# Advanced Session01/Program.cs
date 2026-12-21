@@ -42,17 +42,32 @@ namespace C__Advanced_Session01
             //A Method can be generic even if the class is not generic
             int x = 10;
             int y = 20;
-            Console.WriteLine(x);
-            Console.WriteLine(y);
+            //Console.WriteLine(x);
+            //Console.WriteLine(y);
 
-            Console.WriteLine();
+            //Console.WriteLine();
 
-            Pair.Swap(ref  x, ref y);
+            //Pair.Swap(ref  x, ref y);
 
-            Console.WriteLine($"After  =>  {x}");
+            //Console.WriteLine($"After  =>  {x}");
 
-            Console.WriteLine($"After  =>  {y}");
+            //Console.WriteLine($"After  =>  {y}");
             #endregion
+
+            #region Question5
+
+            //Q5: Write a generic method FindMax<T> that finds maximum value
+            
+
+            int[] numbers = { 10, 30, 50, 70, 100 };
+
+          
+
+            Console.WriteLine(Pair.FindMax(numbers));
+
+            #endregion
+
+
         }
     }
 }

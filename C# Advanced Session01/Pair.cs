@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Text;
 
@@ -23,14 +24,34 @@ namespace C__Advanced_Session01
 
 
 
-        public static void Swap <T>(ref T x, ref T y)
+        //public static void Swap <T>(ref T x, ref T y)
+        //{
+        //    T Temp = x;
+        //    x = y;
+        //    y= Temp;
+
+        //}
+
+        public static void printArray<T> (T[] array)
         {
-            T Temp = x;
-            x = y;
-            y= Temp;
+           foreach (T item in array) 
+                Console.WriteLine (item);
+        }
+
+
+        public static T FindMax <T>  (T[] items) where T : IComparable<T>
+        {
+            T max = items[0];
+            foreach (T item in items)
+            {
+                if(item.CompareTo(max)>0)
+                    max= item;
+            }
+            return max;
 
         }
 
-        
+
+
     }
 }
